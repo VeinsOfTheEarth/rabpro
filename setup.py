@@ -40,5 +40,5 @@ setuptools.setup(
         "License :: OSI Approved :: BSD License",
         "Operating System :: OS Independent",
     ],
-    packages=setuptools.find_packages(where="rabpro"),
+    packages=setuptools.find_packages(),
 )
